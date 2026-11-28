@@ -6,7 +6,7 @@ theme: jekyll-theme-chirpy
 # The language of the webpage › http://www.lingoes.net/en/translator/langcode.htm
 # If it has the same name as one of the files in folder `_data/locales`, the layout language will also be changed,
 # otherwise, the layout language will use the default value of 'en'.
-lang: ko
+lang: ko-KR
 
 # Change to your timezone › https://zones.arilyn.cc
 timezone: Asia/Seoul
@@ -27,22 +27,10 @@ url: "https://jsh27891-lgtm.github.io"
 github:
   username: jsh27891-lgtm # change to your GitHub username
 
-twitter:
-  username: twitter_username # change to your Twitter username
-
 social:
-  # Change to your full name.
-  # It will be displayed as the default author of the posts and the copyright owner in the Footer
-  name: your_full_name
-  email: example@domain.com # change to your email address
-  fediverse_handle: # fill in your fediverse handle. E.g. "@username@domain.com"
+  name: jsh27891-lgtm
   links:
-    # The first element serves as the copyright owner's link
-    - https://twitter.com/username # change to your Twitter homepage
-    - https://github.com/username # change to your GitHub homepage
-    # Uncomment below to add more social links
-    # - https://www.facebook.com/username
-    # - https://www.linkedin.com/in/username
+    - https://github.com/jsh27891-lgtm
 
 # Site Verification Settings
 webmaster_verifications:
@@ -221,6 +209,7 @@ exclude:
   - docs
   - tools
   - README.md
+  - AGENTS.md
   - LICENSE
   - purgecss.js
   - "*.config.js"

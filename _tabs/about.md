@@ -1,8 +1,15 @@
 ---
-# the default layout is 'page'
+title: About
 icon: fas fa-info-circle
-order: 4
+order: 5
 ---
 
-> Add Markdown syntax content to file `_tabs/about.md`{: .filepath } and it will show up on this page.
-{: .prompt-tip }
+인공지능학과에서 공부하는 학부생입니다. 강의나 논문에서 만난 식을 작은 프로그램으로 옮기면서, 기호 하나가 실제 코드에서 어떤 선택이 되는지 기록합니다.
+
+## 관심 있는 질문
+
+**강화학습**에서 가장 궁금한 것은 보상과 행동 사이의 관계입니다. 당장 얻는 보상이 같은 두 행동도 다음에 도달할 상태가 다르면 가치가 달라집니다. 이 차이를 식과 예제로 풀어 보고 싶습니다.
+
+**머신러닝**에서는 모델이 무엇을 학습하도록 목표를 정하는지에 관심이 있습니다. **LLM과 AI 에이전트**에서는 모델이 도구를 선택하는 과정, 그리고 그 선택이 적절했는지 판단하는 기준을 공부하고 싶습니다.
+
+프로젝트별 기록은 [Projects]({{ '/projects/' | relative_url }})에 모읍니다.

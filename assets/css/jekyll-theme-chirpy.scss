@@ -1,0 +1,25 @@
+---
+---
+
+@use 'abstracts/variables' with (
+  $theme: '{{ site.theme_mode }}'
+);
+
+@use 'main{% if jekyll.environment == "production" %}.bundle{% endif %}';
+
+#sidebar #avatar:not(:has(img)) {
+  display: none;
+}
+
+.notebook-intro {
+  max-width: 42rem;
+  margin-block: clamp(2rem, 8vh, 6rem);
+  padding-inline: .25rem;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+
+  h1 { margin-bottom: 1.5rem; }
+  p { line-height: 1.85; }
+  nav { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; margin-top: 2rem; }
+  a { text-decoration: underline; text-underline-offset: .25em; }
+}

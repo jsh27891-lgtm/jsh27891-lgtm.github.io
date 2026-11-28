@@ -1,0 +1,8 @@
+# Keep Chirpy's Korean translations; use the site's English navigation labels.
+tabs:
+  home: Home
+  categories: Categories
+  tags: Tags
+  archives: Archives
+  projects: Projects
+  about: About
