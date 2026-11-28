@@ -11,6 +11,13 @@
   display: none;
 }
 
+// Keep wide display equations scrollable within the article on small screens.
+.content mjx-container[display='true'] {
+  max-width: 100%;
+  overflow-x: auto;
+  padding-block: .25rem;
+}
+
 .notebook-intro {
   max-width: 42rem;
   margin-block: clamp(2rem, 8vh, 6rem);
