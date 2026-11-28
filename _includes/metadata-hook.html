@@ -1,0 +1,6 @@
+<!-- Resolve the default before rendering and before the theme menu initializes. -->
+<script>
+  if (Theme.isToggleable && Theme.isSystemTheme) {
+    Theme.update(Theme.Mode.LIGHT);
+  }
+</script>
